@@ -45,24 +45,6 @@ LastHearth/
 
 The wave flow runs on a GameplayKit `GKStateMachine` (`WaveStates.swift`). Waves are plain data in `WaveDefinition.swift`, and all per-enemy tuning lives in the `EnemyType` enum, so adding a wave or an enemy doesn't touch the game loop.
 
-## Building
-
-Requirements: Xcode 26+ and an iOS 26.5+ simulator or device.
-
-1. **Get the enemy sprites.** The four enemies use AshDeal's [Horror Pixel Art Enemy Pack](https://ashdeal.itch.io). Its license doesn't allow redistribution, so the frames aren't in this repo. Only the atlas definitions are. Download the pack, then run:
-   ```bash
-   scripts/setup_sprites.sh "/path/to/Horror Enemy Pack"
-   ```
-   The script copies each frame from the pack's `Separated Frames` folders into the matching `.imageset`.
-2. Open `LastHearth.xcodeproj`.
-3. Under **Signing & Capabilities**, select your own team and change the bundle identifier if needed.
-4. Build and run. The game is landscape-only.
-
 ## Credits
 
-- Enemy sprites: [Horror Pixel Art Enemy Pack](https://ashdeal.itch.io) by **AshDeal** (not included, see above)
-- Built at the **Apple Developer Academy @ BINUS Tangerang**, Cohort 9, Challenge 6 (*Wonder*)
-
-## License
-
-The source code is © the author. All rights reserved unless a license is added. Third-party assets remain under their original creators' licenses.
+- Enemy sprites: [Horror Pixel Art Enemy Pack](https://ashdeal.itch.io) by **AshDeal** (not included in this repo; restore with `scripts/setup_sprites.sh`)
