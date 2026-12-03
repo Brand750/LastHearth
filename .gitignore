@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Third-party enemy sprites (AshDeal "Horror Pixel Art Enemy Pack").
+# The pack's license forbids redistribution, so only the atlas metadata
+# (Contents.json) is committed. Run scripts/setup_sprites.sh to fill them in.
+LastHearth/Assets.xcassets/Abomination.spriteatlas/**/*.png
+LastHearth/Assets.xcassets/Catto.spriteatlas/**/*.png
+LastHearth/Assets.xcassets/MadGhost.spriteatlas/**/*.png
+LastHearth/Assets.xcassets/Mage.spriteatlas/**/*.png
